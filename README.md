@@ -1,2 +1,0 @@
-# basmala
-ieee
