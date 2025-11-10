@@ -1,0 +1,172 @@
+using System;
+/*
+class BankAccount
+{
+   
+    private string accountNumber;
+    private string ownerName;
+    private double balance;
+
+    
+    public string AccountNumber
+    {
+        get { return accountNumber; }
+    }
+
+    public string OwnerName
+    {
+        get { return ownerName; }
+        set { ownerName = value; }
+    }
+
+    public double Balance
+    {
+        get { return balance; }
+    }
+
+    
+    public BankAccount(string accountNumber, string ownerName)
+    {
+        this.accountNumber = accountNumber;
+        this.ownerName = ownerName;
+        this.balance = 0;
+    }
+
+    public BankAccount(string accountNumber, string ownerName, double balance)
+    {
+        this.accountNumber = accountNumber;
+        this.ownerName = ownerName;
+        this.balance = balance;
+    }
+
+   
+    public void Deposit(double amount)
+    {
+        balance += amount;
+    }
+
+    public void Withdraw(double amount)
+    {
+        balance -= amount;
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        BankAccount acc1 = new BankAccount("123", "Ali");
+        acc1.Deposit(500);
+        acc1.Withdraw(200);
+        Console.WriteLine(acc1.Balance);
+    }
+}
+*/
+/*
+class Vehicle
+{
+    public int Speed { get; set; }
+
+    public virtual void Move()
+    {
+        Console.WriteLine($"Vehicle is moving at {Speed} km/h");
+    }
+}
+
+class Car : Vehicle
+{
+    public string Model { get; set; }
+
+    public Car(string model)
+    {
+        Model = model;
+    }
+
+    public override void Move()
+    {
+        Console.WriteLine($"Car Model {Model} is moving at {Speed} km/h");
+    }
+
+    public void Move(int speed)
+    {
+        Speed = speed;
+        Console.WriteLine($"Car Model {Model} is moving at {Speed} km/h");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Car car1 = new Car("BMW");
+        car1.Move();       
+        car1.Move(120);  
+    }
+}
+*/
+/*
+interface Workable
+{
+    void Work();
+}
+
+abstract class Employee : Workable
+{
+    public string Name { get; set; }
+    public double Salary { get; set; }
+
+    public Employee(string name, double salary)
+    {
+        Name = name;
+        Salary = salary;
+    }
+
+    public abstract double CalculateBonus();
+    public abstract void Work();
+}
+
+class FullTimeEmployee : Employee
+{
+    public FullTimeEmployee(string name, double salary) : base(name, salary) { }
+
+    public override double CalculateBonus()
+    {
+        return Salary * 0.2;
+    }
+
+    public override void Work()
+    {
+        Console.WriteLine($"{Name} is working full time.");
+    }
+}
+
+class PartTimeEmployee : Employee
+{
+    public PartTimeEmployee(string name, double salary) : base(name, salary) { }
+
+    public override double CalculateBonus()
+    {
+        return Salary * 0.1;
+    }
+
+    public override void Work()
+    {
+        Console.WriteLine($"{Name} is working part time.");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Employee e1 = new FullTimeEmployee("Ahmed", 10000);
+        Employee e2 = new PartTimeEmployee("Sara", 5000);
+
+        e1.Work();
+        Console.WriteLine($"{e1.Name} Bonus: {e1.CalculateBonus()}");
+
+        e2.Work();
+        Console.WriteLine($"{e2.Name} Bonus: {e2.CalculateBonus()}");
+    }
+}
+*/
